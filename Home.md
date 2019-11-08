@@ -1,1 +1,13 @@
-temp
+# Forum
+
+Forum är ett forum där användare kan diskutera saker som kategoriseras in i olika _taggar_ (t.ex Datorer, Skola eller Sport)
+
+_Besökare_ kan kolla in olika _trådar_, **söka efter _trådar_, _taggar_ eller _titel_**, och **registrera sig till sidan**.
+
+_Användare_ kan **kolla in olika inlägg**, **söka efter inlägg efter _taggar_ eller _titel_**, **skapa _trådar_** som kategoriseras med olika _taggar_ och **logga ut**.
+
+En tråd består av en _titel_, upp till 3 _taggar_, _text_ och _kommentarer_. _Titeln_, _taggarna_ och _texten_ bestäms av _trådskaparen_ medan _kommentarerna- består endast av _text_ och kan läggas upp av alla _användare_, inklusive den originella _trådskaparen_.
+
+_Taggar_ är fördefinierade av en _administratör_ och används av _trådskapare_ för att kategorisera sin _tråd_.
+
+_Administratörer_ kan göra allting som en användaren kan. Dessutom så kan de **redigera eller ta bort andra _användares_ trådar**, **lägga till, redigera och ta bort _taggar_**. De kan också **stänga av _användare_ eller redigera deras uppgifter*.
