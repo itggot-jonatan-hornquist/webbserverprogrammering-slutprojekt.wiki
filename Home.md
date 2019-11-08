@@ -4,7 +4,7 @@ Phorum är ett forum där användare kan diskutera saker som kategoriseras in i 
 
 _Besökare_ kan kolla in olika _trådar_, **söka efter _trådar_, _taggar_ eller _titel_**, och **registrera sig till sidan**.
 
-**Registrering är tillgängligt för _besökare_ då den ger ett _användarnamn_ och _lösenord_  
+**Registrering** är tillgängligt för _besökare_ då den ger ett _användarnamn_ och _lösenord_  
 
 _Användare_ kan **kolla in olika inlägg**, **söka efter inlägg efter _taggar_ eller _titel_**, **skapa _trådar_** som kategoriseras med olika _taggar_ och **logga ut**.
 
