@@ -1,6 +1,6 @@
-# Forum
+# Phorum
 
-Forum är ett forum där användare kan diskutera saker som kategoriseras in i olika _taggar_ (t.ex Datorer, Skola eller Sport)
+Phorum är ett forum där användare kan diskutera saker som kategoriseras in i olika _taggar_ (t.ex Datorer, Skola eller Sport)
 
 _Besökare_ kan kolla in olika _trådar_, **söka efter _trådar_, _taggar_ eller _titel_**, och **registrera sig till sidan**.
 
